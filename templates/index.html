@@ -1,0 +1,64 @@
+<section class="products" id="shop">
+
+    <h2>Our Beautiful Collection</h2>
+    <p>Choose your favourite little things ♡</p>
+
+    <div class="product-container">
+
+        <div class="product-card">
+            <div class="product-image">🌷</div>
+            <h3>Ribbon Bouquet</h3>
+            <p>Beautiful handmade ribbon flowers.</p>
+            <h4>₹299 onwards</h4>
+            <button onclick="addToCart('Ribbon Bouquet',299)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">💐</div>
+            <h3>Pipe Cleaner Bouquet</h3>
+            <p>Handmade flowers made with love.</p>
+            <h4>₹300 onwards</h4>
+            <button onclick="addToCart('Pipe Cleaner Bouquet',300)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">💎</div>
+            <h3>Fashion Earrings</h3>
+            <p>Elegant jewellery for every occasion.</p>
+            <h4>₹99 onwards</h4>
+            <button onclick="addToCart('Fashion Earrings',99)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🎀</div>
+            <h3>Hair Accessories</h3>
+            <p>Cute clips and beautiful scrunchies.</p>
+            <h4>₹49 onwards</h4>
+            <button onclick="addToCart('Hair Accessories',49)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">🎁</div>
+            <h3>Mini Gift Hamper</h3>
+            <p>Special gifts for your special ones.</p>
+            <h4>₹299 onwards</h4>
+            <button onclick="addToCart('Mini Gift Hamper',299)">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <h2>Your Shopping Cart</h2>
+    <div id="cart">
+        <p>Your cart is empty ♡</p>
+    </div>
+
+</section>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
+<a href="https://www.instagram.com/glamstreet.by_kaur/"
+   target="_blank" class="instagram-btn">
+   Order on Instagram ♡
+</a>
